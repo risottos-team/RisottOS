@@ -72,7 +72,8 @@ X86_64_C_SRC := \
     $(wildcard src/kernel/x86_64/*.c) \
     $(wildcard src/arch/x86_64/*.c) \
     $(wildcard src/arch/x86_64/io/*.c) \
-    $(wildcard src/drivers/x86_64/*/*.c)
+    $(wildcard src/drivers/x86_64/*/*.c) \
+    $(wildcard src/mm/x86_64/*.c)
 
 X86_64_OBJ := $(patsubst src/%.c,$(X86_64_BUILD)/%.o,$(X86_64_C_SRC))
 
