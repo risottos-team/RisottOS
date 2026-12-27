@@ -62,3 +62,41 @@ int serial_try_read(void) {
     return inb(PORT);
 }
 
+void serial_print_hex(uint64_t number) {
+
+    const char *digits = "0123456789ABCDEF";
+
+    for (int shift = 60; shift >= 0; shift -= 4) {
+        uint8_t digit = (number >> shift) & 0x0F;
+        serial_print(digits[digit]);
+    }
+
+}
+void serial_print_hexNL(uint64_t number) {
+
+    const char *digits = "0123456789ABCDEF";
+
+    for (int shift = 60; shift >= 0; shift -= 4) {
+        uint8_t digit = (number >> shift) & 0x0F;
+        serial_print(digits[digit]);
+    }
+    serial_print_string("\n");
+}
+void serial_print_dec(uint64_t number) {
+    char buffer[20];
+    int i = 0;
+
+    if (number == 0) {
+        serial_print('0');
+        return;
+    }
+
+    while (number > 0) {
+        buffer[i++] = '0' + (number % 10);
+        number /= 10;
+    }
+
+    while (i > 0) {
+        serial_print(buffer[--i]);
+    }
+}
