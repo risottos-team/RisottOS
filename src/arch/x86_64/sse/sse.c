@@ -38,6 +38,7 @@ uint8_t sse_init(void){
         return 0;
     } else if (support.SSE1_COMP == true) {
         // SSE1 Enabler here
+        sse_enable();
         return 0;
     }
 
