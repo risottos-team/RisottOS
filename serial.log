@@ -1,0 +1,24 @@
+Hello RisottOS Serial X64
+[CPUID] This CPU Supports SSE and SSE2!
+[SSE]SSE Successfully Enabled
+[CPUID] This CPU Supports SSE and SSE2!
+[IDT] Loaded!
+BB:DD.F VVVV:DDDD  class CC:SS:PI  hdr
+00:00.0 8086:29C0  class 06:00:00  00
+00:01.0 1234:1111  class 03:00:00  00
+00:02.0 8086:10D3  class 02:00:00  00
+00:1F.0 8086:2918  class 06:01:00  80
+00:1F.2 8086:2922  class 01:06:01  80
+00:1F.3 8086:2930  class 0C:05:00  80
+devices: 06
+[ACPI] RSDP response received!
+FFFF8000000F6500
+[ACPI] RSDP response received!
+[ACPI] RSDP signature valid!
+[ACPI] RSDP response received!
+Checksum Valid!PMM Initializing!PMM: START
+PMM: MEMMAP FOUND
+PMM: COMPLETE
+
+type 'help' for commands
+> 
